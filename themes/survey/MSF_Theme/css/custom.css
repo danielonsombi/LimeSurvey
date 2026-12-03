@@ -1,0 +1,226 @@
+/* =========================================
+   MSF EASTERN AFRICA - LIME SURVEY THEME
+   Primary brand colour: RGB(235, 33, 46)
+   ========================================= */
+
+/* 1. Brand colour variables */
+:root {
+    --msf-red: #EB212E;
+    --msf-red-dark: #C71925;
+    --msf-red-light: #FDE8EA;
+    --msf-black: #171717;
+    --msf-grey: #666666;
+    --msf-light-grey: #F3F3F3;
+    --msf-white: #FFFFFF;
+
+    /* Bootstrap theme variables */
+    --bs-primary: #EB212E;
+    --bs-primary-rgb: 235, 33, 46;
+    --bs-success: #EB212E;
+    --bs-success-rgb: 235, 33, 46;
+    --bs-link-color: #EB212E;
+    --bs-link-hover-color: #C71925;
+    --bs-focus-ring-color: rgba(235, 33, 46, 0.25);
+}
+
+/* 2. General page appearance */
+body {
+    background-color: var(--msf-white);
+    color: var(--msf-black);
+}
+
+/* 3. Headings and question titles */
+h1, h2, h3, h4, h5,
+.question-title,
+.question-text {
+    color: var(--msf-black);
+}
+
+/* 4. Navigation and header */
+#survey-nav,
+.navbar,
+.navbar-default {
+    background-color: var(--msf-black) !important;
+    border-color: var(--msf-black) !important;
+}
+
+#survey-nav a,
+.navbar a {
+    color: var(--msf-white);
+}
+
+/* 5. Primary buttons */
+.btn-primary,
+.btn-success,
+#ls-button-submit,
+#ls-button-previous,
+#ls-button-next {
+    background-color: var(--msf-red) !important;
+    border-color: var(--msf-red) !important;
+    color: var(--msf-white) !important;
+}
+
+/* 6. Button hover and focus */
+.btn-primary:hover,
+.btn-success:hover,
+#ls-button-submit:hover,
+#ls-button-previous:hover,
+#ls-button-next:hover {
+    background-color: var(--msf-red-dark) !important;
+    border-color: var(--msf-red-dark) !important;
+    color: var(--msf-white) !important;
+}
+
+/* 7. Links */
+a {
+    color: var(--msf-red);
+}
+
+a:hover,
+a:focus {
+    color: var(--msf-red-dark);
+}
+
+/* 8. Progress bar */
+.progress {
+    background-color: var(--msf-light-grey);
+}
+
+.progress-bar {
+    background-color: var(--msf-red) !important;
+}
+
+/* 9. Selected radio buttons and checkboxes */
+.radio-item input[type=radio]:checked + label::before,
+.checkbox-item input[type=checkbox]:checked + label::before {
+    border-color: var(--msf-red) !important;
+}
+
+.radio-item input[type=radio]:checked + label::after {
+    background-color: var(--msf-red) !important;
+}
+
+.checkbox-item input[type=checkbox]:checked + label::after {
+    color: var(--msf-red) !important;
+}
+
+/* 10. Form controls */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--msf-red) !important;
+    box-shadow: 0 0 0 0.2rem rgba(235, 33, 46, 0.2) !important;
+}
+
+/* 11. Selected navigation tabs */
+.nav-tabs .nav-link.active {
+    color: var(--msf-red) !important;
+    border-bottom-color: var(--msf-red) !important;
+}
+
+/* 12. Question containers */
+.question-container {
+    border-radius: 6px;
+}
+
+/* 13. Success messages and alerts */
+.alert-success {
+    background-color: var(--msf-red-light) !important;
+    border-color: var(--msf-red) !important;
+    color: var(--msf-black) !important;
+}
+
+/* 14. Badges and labels */
+.badge.bg-success {
+    background-color: var(--msf-red) !important;
+}
+
+/* 15. Disabled buttons */
+.btn:disabled,
+.btn.disabled {
+    opacity: 0.55;
+}
+
+
+/* =========================================
+   MSF THEME - ADDITIONAL COLOUR OVERRIDES
+   ========================================= */
+
+:root {
+    --bs-success: #EB212E;
+    --bs-success-rgb: 235, 33, 46;
+    --bs-primary: #EB212E;
+    --bs-primary-rgb: 235, 33, 46;
+    --bs-link-color: #EB212E;
+    --bs-link-hover-color: #C71925;
+}
+
+/* Replace Bootstrap green text */
+.text-success {
+    color: #EB212E !important;
+}
+
+/* Replace green backgrounds */
+.bg-success {
+    background-color: #EB212E !important;
+}
+
+/* Replace green borders */
+.border-success {
+    border-color: #EB212E !important;
+}
+
+/* Replace green buttons */
+.btn-success {
+    background-color: #EB212E !important;
+    border-color: #EB212E !important;
+    color: #FFFFFF !important;
+}
+
+/* Replace green outline buttons */
+.btn-outline-success {
+    color: #EB212E !important;
+    border-color: #EB212E !important;
+}
+
+.btn-outline-success:hover,
+.btn-outline-success:active {
+    background-color: #EB212E !important;
+    border-color: #EB212E !important;
+    color: #FFFFFF !important;
+}
+
+/* Replace green links */
+.link-success {
+    color: #EB212E !important;
+}
+
+/* Replace default green form controls */
+.form-check-input:checked {
+    background-color: #EB212E !important;
+    border-color: #EB212E !important;
+}
+
+/* Replace green progress indicators */
+.progress-bar.bg-success {
+    background-color: #EB212E !important;
+}
+
+/* Use black for general text */
+.text-body,
+.text-dark {
+    color: #171717 !important;
+}
+
+/* Keep headings black */
+h1, h2, h3, h4, h5, h6 {
+    color: #171717;
+}
+
+/* Remove unwanted green focus outlines */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: #EB212E !important;
+    box-shadow: 0 0 0 0.2rem rgba(235, 33, 46, 0.2) !important;
+}
+

@@ -287,3 +287,4 @@ docker/
 /vendor/khaled.alshamaa/ar-php/composer.lock
 /vendor/mk-j/php_xlsxwriter/composer.lock
 /vendor/mockery/mockery/composer.lock
+.env

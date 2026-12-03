@@ -1,0 +1,76 @@
+
+/* MSF Eastern Africa Administration Theme */
+
+:root {
+    --msf-red: #EB212E;
+    --msf-dark-red: #C71925;
+    --msf-black: #171717;
+    --msf-white: #FFFFFF;
+    --msf-grey: #F3F3F3;
+
+    --bs-primary: #EB212E;
+    --bs-primary-rgb: 235, 33, 46;
+    --bs-success: #EB212E;
+    --bs-success-rgb: 235, 33, 46;
+    --bs-link-color: #EB212E;
+    --bs-link-hover-color: #C71925;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-success {
+    background-color: #EB212E !important;
+    border-color: #EB212E !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+    background-color: #C71925 !important;
+    border-color: #C71925 !important;
+}
+
+/* Links */
+a,
+.text-primary {
+    color: #EB212E !important;
+}
+
+a:hover {
+    color: #C71925 !important;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #171717 !important;
+}
+
+.navbar a {
+    color: #FFFFFF !important;
+}
+
+/* Active navigation */
+.nav-pills .nav-link.active {
+    background-color: #EB212E !important;
+    color: #FFFFFF !important;
+}
+
+/* Success indicators */
+.text-success {
+    color: #EB212E !important;
+}
+
+.bg-success {
+    background-color: #EB212E !important;
+}
+
+.border-success {
+    border-color: #EB212E !important;
+}
+
+/* Form fields */
+.form-control:focus,
+.form-select:focus {
+    border-color: #EB212E !important;
+    box-shadow: 0 0 0 0.2rem rgba(235, 33, 46, 0.2) !important;
+}
