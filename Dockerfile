@@ -42,9 +42,15 @@ RUN echo "memory_limit=256M" > /usr/local/etc/php/conf.d/limesurvey.ini \
 # Copy LimeSurvey source code
 COPY . /var/www/html/
 
+# Install custom MSF admin theme
 RUN mkdir -p /var/www/html/upload/admintheme/MSF_Red \
     && cp -a /var/www/html/themes/admin/MSF_Red/. \
        /var/www/html/upload/admintheme/MSF_Red/
+
+# Install custom MSF survey theme
+RUN mkdir -p /var/www/html/upload/themes/survey/MSF_Theme \
+    && cp -a /var/www/html/themes/survey/MSF_Theme/. \
+       /var/www/html/upload/themes/survey/MSF_Theme/
 
 # Set permissions
 RUN chown -R www-data:www-data /var/www/html

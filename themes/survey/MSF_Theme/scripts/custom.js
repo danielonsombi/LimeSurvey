@@ -1,5 +1,5 @@
 (function ($) {
-    const newLabel = 'Continue';
+    const newLabel = 'Start Test';
 
     const updateWelcomeButton = function () {
         const $button = $('#ls-button-next');
