@@ -18,8 +18,6 @@
     --bs-primary-rgb: 235, 33, 46;
     --bs-success: #EB212E;
     --bs-success-rgb: 235, 33, 46;
-    --bs-link-color: #EB212E;
-    --bs-link-hover-color: #C71925;
     --bs-focus-ring-color: rgba(235, 33, 46, 0.25);
 }
 
@@ -69,16 +67,6 @@ h1, h2, h3, h4, h5,
     background-color: var(--msf-red-dark) !important;
     border-color: var(--msf-red-dark) !important;
     color: var(--msf-white) !important;
-}
-
-/* 7. Links */
-a {
-    color: var(--msf-red);
-}
-
-a:hover,
-a:focus {
-    color: var(--msf-red-dark);
 }
 
 /* 8. Progress bar */
@@ -150,8 +138,6 @@ a:focus {
     --bs-success-rgb: 235, 33, 46;
     --bs-primary: #EB212E;
     --bs-primary-rgb: 235, 33, 46;
-    --bs-link-color: #EB212E;
-    --bs-link-hover-color: #C71925;
 }
 
 /* Replace Bootstrap green text */

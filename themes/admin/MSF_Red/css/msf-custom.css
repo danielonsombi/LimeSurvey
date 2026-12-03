@@ -12,8 +12,6 @@
     --bs-primary-rgb: 235, 33, 46;
     --bs-success: #EB212E;
     --bs-success-rgb: 235, 33, 46;
-    --bs-link-color: #EB212E;
-    --bs-link-hover-color: #C71925;
 }
 
 /* Buttons */
@@ -30,16 +28,6 @@
     border-color: #C71925 !important;
 }
 
-/* Links */
-a,
-.text-primary {
-    color: #EB212E !important;
-}
-
-a:hover {
-    color: #C71925 !important;
-}
-
 /* Navigation */
 .navbar {
     background-color: #171717 !important;
@@ -47,6 +35,14 @@ a:hover {
 
 .navbar a {
     color: #FFFFFF !important;
+}
+
+.navbar .dropdown-menu a {
+    color: #212529 !important;
+}
+
+.navbar .dropdown-menu a:hover {
+    color: #C71925 !important;
 }
 
 /* Active navigation */

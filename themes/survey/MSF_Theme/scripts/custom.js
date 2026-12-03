@@ -8,5 +8,6 @@
         }
     };
 
-    $(document).on('ready pjax:scriptcomplete', updateWelcomeButton);
+    $(updateWelcomeButton);
+    $(document).on('pjax:scriptcomplete', updateWelcomeButton);
 })(jQuery);

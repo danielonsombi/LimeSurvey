@@ -23,7 +23,7 @@
         <apiVersion>3</apiVersion>
         <description twig="on"><![CDATA[{{gT("A fruity theme for a flexible use. This theme offers monochromes variations and many options for easy customizations.")}}]]></description>
         <lastUpdate>2026-12-03 06:08:09</lastUpdate>
-        <extends>fruity</extends>
+        <extends>fruity_twentythree</extends>
     </metadata>
 
     <compatibility>
