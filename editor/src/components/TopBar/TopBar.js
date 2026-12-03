@@ -12,7 +12,8 @@ import {
 import { AddQuestion } from 'components/Survey/AddQuestion'
 import SurveyActivationHandler from 'components/PublishSettings/SurveyActivationHandler'
 
-import LogoIcon from '../../assets/images/logo-icon-black.png'
+import config from '../../config'
+import LogoIcon from '../../../../assets/images/logo-icon-black.png'
 //import { ButtonBackToClassicEditor } from './Button/ButtonBackToClassicEditor'
 import { SurveyTitleSelector } from './SurveyTitleSelector'
 import { TopBarActions } from './TopBarActions'
@@ -35,6 +36,7 @@ export const TopBar = ({
   const { operationsBuffer, addToBuffer } = useBuffer()
   const [, setFocusedQuestionGroup] = useState({})
   const [saveState] = useAppState(STATES.SAVE_STATE)
+  const [siteSettings = {}] = useAppState(STATES.SITE_SETTINGS, {})
   const [isSurveyActive] = useAppState(STATES.IS_SURVEY_ACTIVE, false)
   const [currentActiveLanguage] = useAppState(STATES.ACTIVE_LANGUAGE)
   const [showOverViewModal, setShowOverViewModal] = useState(false)
@@ -64,6 +66,7 @@ export const TopBar = ({
     STATES.IS_ADDING_QUESTION_OR_GROUP,
     false
   )
+  const siteName = siteSettings.siteName || config.siteName
 
   const operationsLength = useMemo(() => {
     return operationsBuffer?.getOperations()?.length
@@ -128,7 +131,7 @@ export const TopBar = ({
       <div className="top-bar-left d-flex ps-2 pe-3 ms-1 justify-content-between">
         <a className="top-bar-brand" data-testid="logo-a-tag" href={URLS.ADMIN}>
           <img className="logo" src={LogoIcon} height={34} alt={t('Logo')} />{' '}
-          LimeSurvey
+          {siteName}
         </a>
         {showAddQuestionButton && (
           <AddQuestion id={'topbar-add-question'} className={'ms-auto'} />

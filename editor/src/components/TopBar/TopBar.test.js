@@ -54,6 +54,23 @@ describe('TopBar', () => {
     expect(logoATag).toHaveAttribute('href', `${URLS.ADMIN}`)
   })
 
+  test('shows the configured site name in the top bar', async () => {
+    queryClient.clear()
+    await renderWithProviders(<TopBar surveyId={Survey.sid} />)
+
+    act(() => {
+      queryClient.setQueryData(['appState', STATES.SITE_SETTINGS], {
+        siteName: 'MSF Eastern Africa',
+      })
+    })
+
+    await waitFor(() =>
+      expect(screen.getByTestId('logo-a-tag')).toHaveTextContent(
+        'MSF Eastern Africa'
+      )
+    )
+  })
+
   test('+/x buttons should toggle the question type selector', async () => {
     await renderWithProviders(<TopBar surveyId={Survey.sid} />)
 
