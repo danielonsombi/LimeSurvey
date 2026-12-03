@@ -8,10 +8,12 @@
     --msf-white: #FFFFFF;
     --msf-grey: #F3F3F3;
 
+    --LS-admintheme-basecolor: #EB212E;
     --bs-primary: #EB212E;
     --bs-primary-rgb: 235, 33, 46;
     --bs-success: #EB212E;
     --bs-success-rgb: 235, 33, 46;
+    --bs-focus-ring-color: rgba(235, 33, 46, 0.2);
 }
 
 /* Buttons */
@@ -23,9 +25,39 @@
 }
 
 .btn-primary:hover,
-.btn-success:hover {
+.btn-success:hover,
+.btn-primary:active,
+.btn-success:active {
     background-color: #C71925 !important;
     border-color: #C71925 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-outline-primary,
+.btn-outline-success {
+    color: #EB212E !important;
+    border-color: #EB212E !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-success:hover,
+.btn-outline-success:focus {
+    background-color: #C71925 !important;
+    border-color: #C71925 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:focus,
+.btn-success:focus,
+.btn-outline-primary:focus,
+.btn-outline-success:focus {
+    box-shadow: 0 0 0 0.2rem rgba(235, 33, 46, 0.2) !important;
+}
+
+.btn:disabled,
+.btn.disabled {
+    opacity: 0.55;
 }
 
 /* Navigation */

@@ -1,0 +1,17 @@
+{#
+    Displays the question count on the welcome page when enabled in survey settings.
+#}
+
+<div class="{{ aSurveyInfo.class.questioncount }}" {{ aSurveyInfo.attr.questioncount }}>
+    <div class='{{ aSurveyInfo.class.questioncounttext }} reg-12 mt-3' {{ aSurveyInfo.attr.questioncounttext }}>
+        {% if aSurveyInfo.bShowxquestions == true %}
+            {% if aSurveyInfo.iTotalquestions < 1 %}
+                {{ gT("There are no questions in this quiz.") }}
+            {% elseif aSurveyInfo.iTotalquestions == 1 %}
+                {{ gT("There is 1 question in this quiz.") }}
+            {% else %}
+                {{ gT("There are %s questions in this quiz.") | format(aSurveyInfo.iTotalquestions) }}
+            {% endif %}
+        {% endif %}
+    </div>
+</div>

@@ -42,6 +42,9 @@ RUN echo "memory_limit=256M" > /usr/local/etc/php/conf.d/limesurvey.ini \
 # Copy LimeSurvey source code
 COPY . /var/www/html/
 
+COPY themes/admin/MSF_Red /var/www/html/themes/admin/MSF_Red
+COPY themes/survey/MSF_Theme /var/www/html/themes/survey/MSF_Theme
+
 COPY docker/install-themes.sh /usr/local/bin/install-themes.sh
 
 RUN chmod +x /usr/local/bin/install-themes.sh

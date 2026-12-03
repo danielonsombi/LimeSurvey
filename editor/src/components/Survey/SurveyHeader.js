@@ -317,9 +317,9 @@ export const SurveyHeader = ({
                   {showXQuestions && (
                     <p className="text-secondary mt-4 show-x-questions">
                       {numberOfQuestions === 1
-                        ? st('There is 1 question in this survey.')
+                        ? st('There is 1 question in this quiz.')
                         : format(
-                            st('There are %s questions in this survey.'),
+                            st('There are %s questions in this quiz.'),
                             numberOfQuestions
                           )}
                     </p>
@@ -327,7 +327,7 @@ export const SurveyHeader = ({
 
                   <div className="start-survey-section mt-4 ms-1 d-flex align-items-center gap-3">
                     <Button className="start-button">
-                      {st('Start survey')}
+                      {st('Start Quiz')}
                     </Button>
                     <span className="or-press-enter-text">
                       {format(st('or press %s'), '↩')}

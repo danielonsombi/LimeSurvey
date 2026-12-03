@@ -1,9 +1,10 @@
 (function ($) {
-    const newLabel = 'Start Test';
+    const newLabel = 'Start Quiz';
 
     const updateWelcomeButton = function () {
         const $button = $('#ls-button-next');
-        if ($button.length && $button.text().trim() === 'Start survey') {
+        const currentLabel = $button.text().trim();
+        if ($button.length && ['Start survey', 'Start Test'].includes(currentLabel)) {
             $button.text(newLabel).attr('aria-label', newLabel);
         }
     };
